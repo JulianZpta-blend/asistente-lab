@@ -1,0 +1,23 @@
+# Secrets - NEVER commit these
+.env
+*.pem
+*.key
+credentials
+
+# AWS credentials
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
